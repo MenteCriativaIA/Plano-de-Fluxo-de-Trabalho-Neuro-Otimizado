@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano Neuro-Otimizado | Leandro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --card-bg: #1e293b;
+            --accent-blue: #38bdf8;
+            --accent-purple: #818cf8;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            scroll-behavior: smooth;
+        }
+        .code-font { font-family: 'Fira Code', monospace; }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .glass-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+            border-color: var(--accent-blue);
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .section-badge {
+            background: rgba(56, 189, 248, 0.1);
+            color: var(--accent-blue);
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+        .status-dot {
+            height: 8px;
+            width: 8px;
+            background-color: #10b981;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+            box-shadow: 0 0 8px #10b981;
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <!-- Header / Hero Section -->
+    <header class="relative pt-16 pb-12 px-6 overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full opacity-10 pointer-events-none">
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="w-full h-full">
+                <path d="M0 0 L100 0 L100 100 L0 100 Z" fill="url(#grid-pattern)" />
+                <defs>
+                    <pattern id="grid-pattern" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="white" stroke-width="0.1"/>
+                    </pattern>
+                </defs>
+            </svg>
+        </div>
+        
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div class="inline-flex items-center space-x-2 mb-4 bg-slate-800/50 px-4 py-2 rounded-full border border-slate-700">
+                <span class="status-dot"></span>
+                <span class="text-xs font-medium text-slate-300">Sistema Operativo: IA & Automação</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 tracking-tight">
+                🛠️ Plano de Fluxo de Trabalho <span class="gradient-text">Neuro-Otimizado</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed">
+                Leandro, este plano utiliza os seus pontos fortes (**Memória Operacional Superior**) para contornar as suas fragilidades (**Inatencionalidade e Fadiga Neural**).
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- 1. O "Bootloader" Cerebral -->
+        <section class="glass-card p-8 rounded-3xl md:col-span-2">
+            <div class="flex items-start justify-between mb-6">
+                <div>
+                    <span class="section-badge">Fase 01</span>
+                    <h2 class="text-2xl font-bold mt-2 flex items-center">
+                        🚀 1. O "Bootloader" Cerebral: Vencendo a Inércia Inicial
+                    </h2>
+                </div>
+                <div class="hidden sm:block text-slate-500 italic text-sm">QEEG: Ondas Lentas (Teta/Delta)</div>
+            </div>
+            <p class="text-slate-300 mb-6 leading-relaxed">
+                O seu QEEG mostra dominância de ondas lentas. O seu cérebro demora a "aquecer".
+            </p>
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-slate-900/50 p-6 rounded-2xl border border-slate-800">
+                    <h3 class="text-accent-blue font-semibold mb-3 flex items-center">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        A Regra dos 5 Minutos para Scripts
+                    </h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Quando sentir o "travamento" para começar um código ou automação, comprometa-se a escrever apenas as <strong>docstrings</strong> ou os <strong>imports</strong>.
+                    </p>
+                    <div class="mt-4 p-3 bg-slate-950 rounded-lg text-xs code-font text-blue-400">
+                        # Start here:<br>
+                        import os<br>
+                        import openai<br>
+                        """Início do aquecimento cerebral..."""
+                    </div>
+                </div>
+                <div class="bg-slate-900/50 p-6 rounded-2xl border border-slate-800">
+                    <h3 class="text-accent-purple font-semibold mb-3 flex items-center">
+                        <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                        Ancoragem Visual
+                    </h3>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Não confie na memória para saber por onde começar. Deixe o IDE (VS Code, Cursor, etc.) aberto no ficheiro exacto que precisa de editar antes de terminar o dia anterior.
+                    </p>
+                    <p class="mt-4 text-xs font-bold text-slate-500 uppercase">Por que funciona?</p>
+                    <p class="text-xs text-slate-400 italic">Reduz a carga cognitiva inicial. Uma vez que o "motor" (IMO 133) arranca, a sua memória operacional assume o controlo e o hiperfoco pode ser activado.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Estratégia das 3 Metas Prioritárias -->
+        <section class="glass-card p-8 rounded-3xl">
+            <span class="section-badge">Fase 02</span>
+            <h2 class="text-2xl font-bold mt-2 mb-4">🎯 2. Estratégia das 3 Metas</h2>
+            <p class="text-sm text-slate-400 mb-6 italic">
+                O seu laudo na Figura de Rey mostrou foco nos detalhes antes do todo (Médio Inferior em Planeamento).
+            </p>
+            <div class="space-y-4">
+                <div class="flex items-center p-4 bg-slate-800/30 rounded-xl border-l-4 border-blue-500">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-blue-500/20 text-blue-500 flex items-center justify-center font-bold text-sm mr-4">1</div>
+                    <div>
+                        <p class="text-sm font-semibold">Meta 1 (Input)</p>
+                        <p class="text-xs text-slate-500">Estruturar o esquema do banco de dados/JSON.</p>
+                    </div>
+                </div>
+                <div class="flex items-center p-4 bg-slate-800/30 rounded-xl border-l-4 border-purple-500">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-purple-500/20 text-purple-500 flex items-center justify-center font-bold text-sm mr-4">2</div>
+                    <div>
+                        <p class="text-sm font-semibold">Meta 2 (Logic)</p>
+                        <p class="text-xs text-slate-500">Função core de integração com API (OpenAI/Anthropic).</p>
+                    </div>
+                </div>
+                <div class="flex items-center p-4 bg-slate-800/30 rounded-xl border-l-4 border-emerald-500">
+                    <div class="flex-shrink-0 w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-500 flex items-center justify-center font-bold text-sm mr-4">3</div>
+                    <div>
+                        <p class="text-sm font-semibold">Meta 3 (Output)</p>
+                        <p class="text-xs text-slate-500">Formatar a resposta final da automação.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-6 p-4 bg-amber-500/10 rounded-xl border border-amber-500/20 text-xs text-amber-200">
+                <strong>Dica Técnica:</strong> Utilize ferramentas como Linear ou Trello com colunas granulares. O "check" visual compensa a baixa motivação funcional (Escala AAMA).
+            </div>
+        </section>
+
+        <!-- 3. Pomodoro 2.0 -->
+        <section class="glass-card p-8 rounded-3xl">
+            <span class="section-badge">Fase 03</span>
+            <h2 class="text-2xl font-bold mt-2 mb-4">⏲️ 3. Pomodoro 2.0: Ciclos Reais</h2>
+            <div class="mb-6">
+                <div class="flex items-end justify-between mb-2">
+                    <span class="text-xs font-bold text-slate-500">MODO: FLUXO 50/10</span>
+                    <span class="text-xs text-rose-400 font-semibold animate-pulse">ALERTA FADIGA</span>
+                </div>
+                <div class="w-full h-4 bg-slate-900 rounded-full flex overflow-hidden">
+                    <div class="h-full bg-blue-600 w-5/6 relative">
+                        <span class="absolute inset-0 flex items-center justify-center text-[10px] font-bold">50 MIN WORK</span>
+                    </div>
+                    <div class="h-full bg-emerald-500 w-1/6 relative">
+                        <span class="absolute inset-0 flex items-center justify-center text-[10px] font-bold">10 MIN</span>
+                    </div>
+                </div>
+            </div>
+            <ul class="space-y-4 text-sm">
+                <li class="flex items-start">
+                    <span class="text-blue-400 mr-2">•</span>
+                    <p><strong class="text-slate-200">50 Minutos de Deep Work:</strong> Sem notificações, focado apenas na lógica da automação.</p>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-emerald-400 mr-2">•</span>
+                    <p><strong class="text-slate-200">10 Minutos de Descanso REAL:</strong> NADA DE TELAS. Levante-se, beba água ou olhe pela janela.</p>
+                </li>
+            </ul>
+            <p class="mt-6 text-xs text-slate-400 leading-relaxed bg-slate-900 p-4 rounded-xl italic">
+                O seu cérebro "cansa cedo" (Picos de Delta com olhos abertos). Se passar de 90 minutos sem pausa, o seu erro de sintaxe vai disparar.
+            </p>
+        </section>
+
+        <!-- 4. A IA como sua Prótese Executiva -->
+        <section class="glass-card p-8 rounded-3xl">
+            <span class="section-badge">Fase 04</span>
+            <h2 class="text-2xl font-bold mt-2 mb-4">🤖 4. IA como Prótese Executiva</h2>
+            <div class="space-y-6">
+                <div>
+                    <h3 class="text-sm font-bold text-blue-400 uppercase tracking-widest mb-2">Context Window</h3>
+                    <p class="text-sm text-slate-400">Dite para a IA: "Estou a começar o projecto X. Estas são as 3 metas. Se eu perguntar 'onde eu estava?', resume o progresso."</p>
+                </div>
+                <div>
+                    <h3 class="text-sm font-bold text-purple-400 uppercase tracking-widest mb-2">Documentação Real-Time</h3>
+                    <p class="text-sm text-slate-400">Use transcrição para "pensar alto" enquanto desenha a lógica. Isso tira o peso da organização interna (seu ponto fraco).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Sincronização Biológica -->
+        <section class="glass-card p-8 rounded-3xl">
+            <span class="section-badge">Fase 05</span>
+            <h2 class="text-2xl font-bold mt-2 mb-4">🌅 5. Sincronização Biológica</h2>
+            <div class="flex flex-col space-y-4">
+                <div class="bg-gradient-to-r from-orange-500/10 to-blue-500/10 p-5 rounded-2xl border border-orange-500/20">
+                    <h3 class="text-orange-400 text-sm font-bold mb-1">MANHÃ: Exposição Solar</h3>
+                    <p class="text-xs text-slate-400">10-15 min de luz solar ao acordar. Ajuda a suprimir a melatonina e reduzir ondas Teta residuais.</p>
+                </div>
+                <div class="bg-gradient-to-r from-indigo-500/10 to-slate-900 p-5 rounded-2xl border border-indigo-500/20">
+                    <h3 class="text-indigo-400 text-sm font-bold mb-1">20H: O "Shutdown" de Engenheiro</h3>
+                    <p class="text-xs text-slate-400">Pare de lidar com problemas de lógica. O seu cérebro tem dificuldade em desligar (Beta Rápido Alto). Proteja o seu sono.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Resumo de Execução Diária -->
+        <section class="glass-card p-8 rounded-3xl md:col-span-2 overflow-x-auto">
+            <span class="section-badge">Cronograma</span>
+            <h2 class="text-2xl font-bold mt-2 mb-6">📊 6. Resumo de Execução Diária</h2>
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="border-b border-slate-800 text-xs font-bold text-slate-500 uppercase tracking-wider">
+                        <th class="py-4 px-4">Período</th>
+                        <th class="py-4 px-4">Actividade</th>
+                        <th class="py-4 px-4">Objectivo Neuro</th>
+                    </tr>
+                </thead>
+                <tbody class="text-sm">
+                    <tr class="border-b border-slate-800/50 hover:bg-slate-800/20 transition-colors">
+                        <td class="py-4 px-4 font-semibold text-blue-400">Manhã</td>
+                        <td class="py-4 px-4 text-slate-300">Tarefas de Alta Complexidade (Lógica/Arquitectura)</td>
+                        <td class="py-4 px-4 text-slate-400">Aproveitar o pico de energia pós-aquecimento.</td>
+                    </tr>
+                    <tr class="border-b border-slate-800/50 hover:bg-slate-800/20 transition-colors">
+                        <td class="py-4 px-4 font-semibold text-emerald-400">Tarde</td>
+                        <td class="py-4 px-4 text-slate-300">Reuniões, E-mails e Testes de Automação</td>
+                        <td class="py-4 px-4 text-slate-400">Tarefas que exigem menos "profundidade" lógica.</td>
+                    </tr>
+                    <tr class="hover:bg-slate-800/20 transition-colors">
+                        <td class="py-4 px-4 font-semibold text-purple-400">Noite</td>
+                        <td class="py-4 px-4 text-slate-300">Estudo Passivo ou Planeamento do dia seguinte</td>
+                        <td class="py-4 px-4 text-slate-400">Preparar o "Bootloader" para a manhã seguinte.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Final Quote -->
+        <div class="md:col-span-2 text-center mt-8 py-10 px-6 bg-slate-900/40 rounded-[3rem] border border-slate-800 border-dashed">
+            <h3 class="text-xl font-bold text-slate-300 mb-4 italic">Conclusão Clínica Aplicada</h3>
+            <p class="max-w-2xl mx-auto text-slate-400 leading-relaxed">
+                Leandro, você é um "computador" com uma <span class="text-blue-400 font-bold">RAM fantástica (IMO 133)</span>, mas com um sistema de refrigeração sensível. Respeite as pausas antes do sistema sobreaquecer.
+            </p>
+        </div>
+
+    </main>
+
+    <footer class="text-center py-10 text-slate-600 text-xs uppercase tracking-[0.2em]">
+        Dashboard de Performance Neuro-Otimizada &bull; 2024
+    </footer>
+
+    <script>
+        // Interatividade simples: Scroll suave e efeitos de fade-in
+        const cards = document.querySelectorAll('.glass-card');
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        cards.forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'all 0.6s cubic-bezier(0.22, 1, 0.36, 1)';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
